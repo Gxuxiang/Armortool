@@ -1,0 +1,10 @@
+node_modules
+dist
+research
+.vite
+*.log
+test-results
+artifacts
+*.tsbuildinfo
+__pycache__
+*.pyc

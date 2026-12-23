@@ -1,0 +1,11 @@
+﻿import bpy
+print('INSTALL_START', bpy.app.version_string)
+print('USER_ADDONS', bpy.utils.user_resource('SCRIPTS', path='addons'))
+res = bpy.ops.preferences.addon_install(filepath=r'D:\Projects\Armortool\release\armorform_blender-0.1.0.zip', overwrite=True)
+print('INSTALL_RESULT', res)
+res2 = bpy.ops.preferences.addon_enable(module='armorform_blender')
+print('ENABLE_RESULT', res2)
+print('ENABLED', 'armorform_blender' in bpy.context.preferences.addons)
+print('PROP', hasattr(bpy.context.scene, 'armorform'))
+bpy.ops.wm.save_userpref()
+print('SAVED_PREFS')
